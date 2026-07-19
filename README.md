@@ -1,7 +1,7 @@
-# food-delivery-analytics-pipeline
+# Food-delivery-analytics-pipeline
 Data analytics pipeline for a food delivery platform; cleaning, RFM segmentation, statistical testing, and visualization in Python (pandas, seaborn, statsmodels
 
-# Table des matières
+## Table des matières
 
 
 * Background and Overview
@@ -11,7 +11,7 @@ Data analytics pipeline for a food delivery platform; cleaning, RFM segmentation
 * Recommendations
 
 
-# 1. Background and Overview
+## 1. Background and Overview
 
 FOOD+ est une plateforme de livraison de repas opérant dans plusieurs régions de Tunisie, mettant en relation des clients, des restaurants partenaires et un catalogue de plats. Ce projet a pour objectif de dérouler un pipeline complet de data analysis afin de transformer les données brutes de commandes en indicateurs exploitables pour la direction : qualité des données, dynamique du chiffre d'affaires, comportement client (RFM), et facteurs statistiquement liés au montant des commandes.
 
@@ -25,13 +25,13 @@ Objectifs du projet :
 * Produire un tableau de bord visuel synthétisant les résultats.
 
 Diagramme du pipeline :
-![Tableau de bord FOOD+](figures/dashboard.png)
+![Diagram du pipeline](figures/dashboard.png)
  
 
 Stack technique : Python 3, pandas, numpy, matplotlib, seaborn, scipy.stats, statsmodels.
 
 
-# 2. Data Structure Overview
+## 2. Data Structure Overview
 
 Le projet s'appuie sur 3 tables de dimensions et 1 table de faits, consolidées en une table analytique unique.
 
@@ -41,7 +41,7 @@ Modèle de données (schéma en étoile) :
 
 
 
-# 3. Executive Summary
+## 3. Executive Summary
 
 Le pipeline a permis de fiabiliser ~2 970 commandes exploitables (sur 3 025 brutes) et de dégager les tendances suivantes :
 
@@ -55,7 +55,7 @@ Le pipeline a permis de fiabiliser ~2 970 commandes exploitables (sur 3 025 brut
 
 
 
-# 4. Insights Deep Dive
+## 4. Insights Deep Dive
 
 * 4.1 Qualité et nettoyage des données
 
@@ -81,7 +81,7 @@ Chaque client est scoré de 1 à 5 sur ses quintiles de Récence, Fréquence et 
 "Tacos poulet" et "Plateau Traiteur" génèrent à eux seuls une part disproportionnée du CA, loin devant le reste du top 10.
 Grand Tunis et Sahel concentrent le plus gros volume de commandes ; le Sahel se distingue par une proportion élevée de "Menu complet" malgré un volume total plus faible que Grand Tunis.
 
-# 5. Recommendations
+## 5. Recommendations
 * Capitaliser sur les best-sellers : mettre en avant "Tacos poulet" et "Plateau Traiteur" dans les campagnes marketing et sécuriser leur chaîne d'approvisionnement, vu leur poids disproportionné dans le CA.
 * Plan d'action anti-creux saisonnier : investiguer les causes du creux de décembre (concurrence, saisonnalité, fêtes) et préparer des promotions ciblées pour ce mois, en s'appuyant sur la dynamique positive observée en fin de période.
 * Activer le segment "Faible" (35 clients) : lancer des campagnes de réactivation (offres de bienvenue, relances personnalisées) pour ce segment à risque de churn, et un programme de fidélité pour consolider le segment "Excellent".
