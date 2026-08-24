@@ -1,0 +1,201 @@
+id_client,nom_client,ville,age,date_inscription
+CL0001,Hamza Baccouche,Monastir,42,2024-05-08
+CL0002,Zied Sassi,Ariana,61,2024-07-21
+CL0003,Youssef Zouari,Sousse,52,2023-03-19
+CL0004,Emna Ferjani,La Marsa,24,2025-02-05
+CL0005,Fatma Kefi,Ben Arous,63,2024-02-08
+CL0006,Dorra Zouari,Gabes,63,2023-05-20
+CL0007,Yasmine Zouari,Nabeul,25,2025-01-01
+CL0008,Nesrine Amri,Ben Arous,55,2024-10-23
+CL0009,Walid Jendoubi,Sousse,37,2023-02-17
+CL0010,Ines Baccouche,Nabeul,45,2023-06-23
+CL0011,Aymen Bouazizi,Gabes,38,2023-01-15
+CL0012,Firas Gharbi,Bizerte,54,2023-09-01
+CL0013,Firas Ben Ali,Hammamet,64,2023-03-31
+CL0014,Dorra Guesmi,La Marsa,55,2024-09-30
+CL0015,Dorra Baccouche,Gabes,61,2024-04-15
+CL0016,Mehdi Ferjani,Bizerte,62,2025-06-01
+CL0017,Anis Guesmi,Sousse,22,2024-11-05
+CL0018,Hamza Hamdi,Sfax,29,2024-07-04
+CL0019,Sarra Mansour,Ariana,51,2024-04-03
+CL0020,Mohamed Bouazizi,Sfax,45,2023-02-19
+CL0021,Ines Bouazizi,Hammamet,20,2023-03-05
+CL0022,Yasmine Baccouche,Sfax,22,2024-07-08
+CL0023,Aymen Hamdi,Ariana,42,2023-01-04
+CL0024,Nesrine Mansour,Monastir,46,2023-02-08
+CL0025,Fatma Guesmi,Hammamet,25,2023-07-17
+CL0026,Malek Karray,La Marsa,26,2025-03-06
+CL0027,Hamza Mansour,Sousse,24,2024-02-18
+CL0028,Fatma Mansour,Sfax,44,2024-09-30
+CL0029,Dorra Kefi,Nabeul,18,2024-01-06
+CL0030,Emna Ben Ali,Ben Arous,44,2023-06-05
+CL0031,Sami Sassi,Ben Arous,40,2023-12-01
+CL0032,Amina Chaabane,Ben Arous,39,2023-03-24
+CL0033,Anis Sassi,Hammamet,49,2024-11-24
+CL0034,Amina Chebbi,Gabes,42,2023-06-15
+CL0035,Mohamed Chaabane,La Marsa,52,2023-12-05
+CL0036,Firas Trabelsi,Gabes,53,2025-06-01
+CL0037,Nesrine Jendoubi,Hammamet,61,2024-06-16
+CL0038,Sana Jendoubi,Ariana,55,2024-02-17
+CL0039,Yasmine Baccouche,La Marsa,42,2024-05-03
+CL0040,Amira Mansour,Tunis,41,2024-12-06
+CL0041,Sarra Guesmi,Nabeul,29,2023-08-18
+CL0042,Amina Baccouche,Bizerte,46,2024-07-26
+CL0043,Wassim Sassi,Sousse,24,2025-02-24
+CL0044,Wassim Zouari,Ariana,61,2024-05-30
+CL0045,Rania Gharbi,Ben Arous,57,2024-02-06
+CL0046,Sami Ben Ali,La Marsa,23,2023-05-11
+CL0047,Amira Trabelsi,Sousse,54,2023-08-12
+CL0048,Dorra Ferjani,Sousse,23,2025-05-01
+CL0049,Bilel Hamdi,Hammamet,51,2024-05-02
+CL0050,Rim Gharbi,Ariana,22,2023-09-29
+CL0051,Sana Belhaj,Hammamet,40,2024-01-12
+CL0052,Zied Gharbi,Hammamet,48,2024-06-04
+CL0053,Mehdi Baccouche,Bizerte,52,2024-04-28
+CL0054,Mehdi Sassi,Ariana,37,2024-09-21
+CL0055,Youssef Amri,Ariana,61,2023-08-20
+CL0056,Ines Kefi,Sousse,54,2024-08-07
+CL0057,Bilel Karray,Bizerte,27,2024-02-03
+CL0058,Emna Amri,Ariana,49,2025-04-26
+CL0059,Zied Trabelsi,Nabeul,52,2023-05-23
+CL0060,Sami Bouazizi,Ariana,33,2023-05-14
+CL0061,Sami Neji,Nabeul,52,2024-02-20
+CL0062,Sami Rekik,Tunis,60,2024-04-02
+CL0063,Mehdi Baccouche,Monastir,56,2024-09-13
+CL0064,Yasmine Jendoubi,Tunis,53,2023-12-30
+CL0065,Slim Neji,Ben Arous,47,2025-04-02
+CL0066,Ines Guesmi,Ariana,30,2024-03-02
+CL0067,Ines Ferjani,La Marsa,55,2023-04-27
+CL0068,Dorra Sassi,Tunis,35,2023-04-18
+CL0069,Slim Jendoubi,Sfax,43,2025-05-26
+CL0070,Fatma Trabelsi,Bizerte,32,2023-05-01
+CL0071,Yasmine Rekik,Nabeul,32,2025-05-03
+CL0072,Amira Hamdi,Monastir,25,2023-09-08
+CL0073,Rim Chaabane,Gabes,63,2023-03-26
+CL0074,Rim Kefi,Sfax,24,2023-10-02
+CL0075,Firas Mansour,La Marsa,22,2024-07-07
+CL0076,Hamza Gharbi,Sousse,61,2024-01-21
+CL0077,Yasmine Chebbi,Hammamet,44,2024-12-08
+CL0078,Ahmed Guesmi,Nabeul,38,2024-07-03
+CL0079,Mehdi Ferjani,Gabes,52,2023-12-27
+CL0080,Aymen Sassi,La Marsa,36,2024-07-25
+CL0081,Rania Karray,Gabes,24,2025-05-24
+CL0082,Youssef Mansour,La Marsa,52,2024-01-06
+CL0083,Fatma Karray,Nabeul,26,2023-05-19
+CL0084,Emna Trabelsi,Tunis,43,2024-01-03
+CL0085,Slim Sassi,Nabeul,62,2025-01-26
+CL0086,Dorra Ben Ali,Ariana,61,2023-07-15
+CL0087,Salma Hamdi,La Marsa,34,2025-05-04
+CL0088,Salma Kefi,Ben Arous,54,2024-06-13
+CL0089,Aymen Bouazizi,Ben Arous,46,2024-06-25
+CL0090,Bilel Bouazizi,Ben Arous,40,2023-10-13
+CL0091,Salma Mansour,Monastir,24,2025-04-08
+CL0092,Dorra Gharbi,Bizerte,35,2023-02-02
+CL0093,Anis Rekik,Hammamet,48,2023-09-26
+CL0094,Amina Mansour,Sfax,64,2024-01-12
+CL0095,Yasmine Kefi,Sousse,18,2024-03-05
+CL0096,Emna Mansour,Tunis,51,2024-03-02
+CL0097,Anis Ben Ali,Tunis,57,2023-05-14
+CL0098,Youssef Neji,Sfax,62,2023-07-23
+CL0099,Wassim Hamdi,Hammamet,37,2023-03-27
+CL0100,Mehdi Guesmi,Nabeul,23,2024-05-30
+CL0101,Mohamed Trabelsi,La Marsa,30,2023-11-12
+CL0102,Anis Hamdi,Ariana,57,2024-05-24
+CL0103,Bilel Hamdi,Ariana,59,2024-06-14
+CL0104,Yasmine Rekik,La Marsa,47,2024-09-23
+CL0105,Youssef Mansour,Ariana,23,2024-05-07
+CL0106,Hamza Hamdi,Tunis,23,2024-08-06
+CL0107,Firas Jendoubi,Sfax,40,2024-06-12
+CL0108,Zied Kefi,Hammamet,45,2024-08-10
+CL0109,Hamza Belhaj,Monastir,19,2024-07-08
+CL0110,Nesrine Sassi,Ariana,50,2023-10-12
+CL0111,Anis Ben Ali,La Marsa,43,2023-08-10
+CL0112,Sami Zouari,La Marsa,18,2024-12-09
+CL0113,Ahmed Chebbi,Gabes,22,2023-11-05
+CL0114,Hamza Bouazizi,La Marsa,39,2024-05-09
+CL0115,Rania Mansour,Ben Arous,51,2023-06-27
+CL0116,Rania Bouazizi,Hammamet,56,2024-01-24
+CL0117,Aymen Baccouche,Sousse,38,2024-04-21
+CL0118,Amira Jendoubi,Gabes,31,2024-07-17
+CL0119,Ines Baccouche,Bizerte,63,2024-04-18
+CL0120,Rim Ferjani,Gabes,39,2023-11-21
+CL0121,Zied Guesmi,Bizerte,32,2025-05-15
+CL0122,Rania Bouazizi,Monastir,38,2024-04-06
+CL0123,Emna Rekik,Bizerte,18,2024-12-28
+CL0124,Amina Chaabane,Gabes,32,2024-10-25
+CL0125,Ines Ben Ali,Gabes,42,2024-05-17
+CL0126,Youssef Mansour,Ariana,61,2025-03-08
+CL0127,Hamza Amri,La Marsa,52,2023-04-26
+CL0128,Rania Zouari,Nabeul,54,2025-04-08
+CL0129,Yasmine Zouari,Sousse,43,2025-02-04
+CL0130,Zied Kefi,Nabeul,23,2024-03-29
+CL0131,Karim Neji,Hammamet,36,2024-10-22
+CL0132,Aymen Jendoubi,La Marsa,64,2024-04-13
+CL0133,Emna Belhaj,La Marsa,20,2023-08-30
+CL0134,Sana Jendoubi,Nabeul,59,2024-12-20
+CL0135,Amina Rekik,Gabes,50,2023-08-10
+CL0136,Salma Gharbi,Sfax,31,2023-10-11
+CL0137,Sarra Ben Ali,Monastir,54,2024-04-12
+CL0138,Anis Sassi,Monastir,57,2025-01-23
+CL0139,Amina Neji,Ben Arous,20,2023-12-12
+CL0140,Youssef Chebbi,Ben Arous,23,2024-03-20
+CL0141,Fatma Ferjani,Tunis,49,2023-02-07
+CL0142,Nesrine Chebbi,Ariana,64,2023-04-15
+CL0143,Karim Chebbi,Sfax,19,2023-02-20
+CL0144,Amira Belhaj,Nabeul,49,2023-03-06
+CL0145,Mehdi Kefi,Ariana,24,2025-02-20
+CL0146,Ahmed Guesmi,Sfax,48,2025-01-27
+CL0147,Sami Baccouche,Bizerte,47,2025-01-09
+CL0148,Wassim Amri,Ben Arous,22,2023-02-20
+CL0149,Walid Trabelsi,Sousse,49,2023-03-11
+CL0150,Slim Ferjani,Sfax,60,2023-09-10
+CL0151,Nour Jendoubi,Nabeul,58,2024-05-23
+CL0152,Ahmed Rekik,Sfax,19,2023-10-28
+CL0153,Zied Chaabane,Gabes,29,2024-03-14
+CL0154,Ahmed Bouazizi,Sousse,29,2023-06-05
+CL0155,Fatma Zouari,Sfax,39,2024-10-19
+CL0156,Walid Gharbi,Sfax,24,2023-10-10
+CL0157,Slim Gharbi,Ben Arous,58,2023-03-01
+CL0158,Nour Mansour,Monastir,54,2024-10-30
+CL0159,Rim Chebbi,Ben Arous,55,2025-03-23
+CL0160,Mohamed Gharbi,Sousse,27,2023-01-14
+CL0161,Anis Kefi,Gabes,18,2024-01-29
+CL0162,Amina Guesmi,Hammamet,60,2025-01-14
+CL0163,Rania Neji,Monastir,31,2024-09-27
+CL0164,Mehdi Belhaj,Hammamet,48,2025-02-09
+CL0165,Yasmine Bouazizi,La Marsa,60,2024-01-09
+CL0166,Zied Ben Ali,Nabeul,19,2023-12-02
+CL0167,Salma Chaabane,Gabes,18,2024-09-30
+CL0168,Anis Bouazizi,Sousse,18,2023-05-19
+CL0169,Ahmed Baccouche,Nabeul,25,2023-08-04
+CL0170,Amina Bouazizi,Nabeul,20,2024-06-24
+CL0171,Anis Belhaj,Hammamet,56,2024-08-24
+CL0172,Sana Baccouche,La Marsa,46,2023-04-18
+CL0173,Slim Mansour,Nabeul,64,2024-04-02
+CL0174,Wassim Gharbi,Monastir,55,2023-11-25
+CL0175,Nesrine Zouari,Ben Arous,63,2024-03-27
+CL0176,Ahmed Ferjani,Gabes,29,2025-05-12
+CL0177,Fatma Ferjani,Bizerte,31,2023-03-10
+CL0178,Firas Bouazizi,Nabeul,57,2025-06-14
+CL0179,Yasmine Bouazizi,Gabes,29,2024-02-09
+CL0180,Malek Rekik,Bizerte,20,2024-11-25
+CL0181,Fatma Amri,Tunis,49,2024-01-18
+CL0182,Amina Kefi,Sousse,55,2023-10-07
+CL0183,Amira Hamdi,Ariana,63,2024-11-24
+CL0184,Sarra Baccouche,Gabes,61,2024-09-10
+CL0185,Rania Neji,Tunis,23,2023-05-10
+CL0186,Sarra Jendoubi,Ben Arous,54,2024-09-26
+CL0187,Zied Rekik,Bizerte,57,2024-11-08
+CL0188,Mehdi Ben Ali,Monastir,50,2023-12-16
+CL0189,Malek Mansour,Nabeul,56,2025-04-13
+CL0190,Youssef Karray,La Marsa,57,2024-07-30
+CL0191,Nesrine Bouazizi,Hammamet,38,2023-10-28
+CL0192,Rim Bouazizi,Ariana,19,2023-01-10
+CL0193,Slim Sassi,Hammamet,39,2024-08-30
+CL0194,Ahmed Neji,Bizerte,27,2023-07-08
+CL0195,Youssef Mansour,Bizerte,23,2024-11-11
+CL0196,Salma Rekik,Ariana,23,2024-04-17
+CL0197,Slim Zouari,Bizerte,50,2024-02-25
+CL0198,Wassim Hamdi,Monastir,41,2023-05-28
+CL0199,Aymen Guesmi,Bizerte,43,2024-10-02
+CL0200,Nesrine Ben Ali,Tunis,53,2023-05-30

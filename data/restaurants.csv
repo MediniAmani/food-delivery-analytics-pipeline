@@ -1,0 +1,13 @@
+id_restaurant,nom_restaurant,ville,region
+R001,Le Tunisien Gourmet,Tunis,Grand Tunis
+R002,Pizza Bella,Ariana,Grand Tunis
+R003,Sushi Zen,Tunis,Grand Tunis
+R004,Burger House,La Marsa,Grand Tunis
+R005,Le Petit Bistrot,Sousse,Sahel
+R006,Tacos Loco,Monastir,Sahel
+R007,Pasta Amore,Sfax,Sud-Est
+R008,Grill Master,Sfax,Sud-Est
+R009,Salade & Co,Nabeul,Cap Bon
+R010,Wok Express,Bizerte,Nord-Ouest
+R011,Creperie du Coin,Hammamet,Cap Bon
+R012,Cafe Central,Gabes,Sud-Ouest

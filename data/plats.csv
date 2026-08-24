@@ -1,0 +1,40 @@
+id_plat,nom_plat,categorie,prix_unitaire
+PL0001,Salade Cesar,Entree,12.19
+PL0002,Brik a l'oeuf,Entree,9.51
+PL0003,Soupe du jour,Entree,12.87
+PL0004,Nems,Entree,11.58
+PL0005,Houmous,Entree,6.75
+PL0006,Carpaccio,Entree,13.8
+PL0007,Bruschetta,Entree,12.09
+PL0008,Salade grecque,Entree,12.29
+PL0009,Couscous royal,Plat principal,14.95
+PL0010,Escalope milanaise,Plat principal,22.36
+PL0011,Pizza margherita,Plat principal,20.53
+PL0012,Burger classique,Plat principal,33.32
+PL0013,Sushi mix 12p,Plat principal,26.81
+PL0014,Tacos poulet,Plat principal,30.92
+PL0015,Pates carbonara,Plat principal,22.2
+PL0016,Grillades mixtes,Plat principal,17.23
+PL0017,Poisson grille,Plat principal,24.76
+PL0018,Poulet roti,Plat principal,13.47
+PL0019,Tagine agneau,Plat principal,31.04
+PL0020,Riz cantonais,Plat principal,26.53
+PL0021,Tiramisu,Dessert,10.31
+PL0022,Baklawa,Dessert,7.48
+PL0023,Mousse chocolat,Dessert,11.79
+PL0024,Creme brulee,Dessert,11.25
+PL0025,Fruits frais,Dessert,10.45
+PL0026,Assida,Dessert,6.36
+PL0027,Cheesecake,Dessert,8.27
+PL0028,Jus d'orange,Boisson,3.26
+PL0029,Citronnade,Boisson,3.93
+PL0030,Eau minerale,Boisson,7.1
+PL0031,Soda,Boisson,7.47
+PL0032,The a la menthe,Boisson,8.81
+PL0033,Cafe,Boisson,4.95
+PL0034,Smoothie mangue,Boisson,5.22
+PL0035,Menu Duo,Menu complet,39.09
+PL0036,Menu Famille,Menu complet,30.68
+PL0037,Menu Solo Premium,Menu complet,28.9
+PL0038,Formule Midi,Menu complet,39.27
+PL0039,Plateau Traiteur,Menu complet,31.81
